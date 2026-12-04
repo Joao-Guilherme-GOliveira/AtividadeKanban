@@ -1,4 +1,4 @@
-package com.phietro.kanban.ui.adapter
+package com.joaog.kanban.ui.adapter
 
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity

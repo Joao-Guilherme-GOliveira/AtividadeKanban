@@ -1,4 +1,4 @@
-package com.phietro.kanban.data.model
+package com.joaog.kanban.data.model
 import android.os.Parcelable
 import kotlinx.android.parcel.Parcelize
 

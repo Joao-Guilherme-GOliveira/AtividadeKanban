@@ -1,4 +1,4 @@
-package com.phietro.kanban.ui
+package com.joaog.kanban.ui
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
@@ -7,11 +7,11 @@ import android.view.ViewGroup
 import android.widget.Toast
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.phietro.kanban.R
-import com.phietro.kanban.data.model.Status
-import com.phietro.kanban.data.model.Task
-import com.phietro.kanban.databinding.FragmentDoneBinding
-import com.phietro.kanban.ui.adapter.TaskAdapter
+import com.joaog.kanban.R
+import com.joaog.kanban.data.model.Status
+import com.joaog.kanban.data.model.Task
+import com.joaog.kanban.databinding.FragmentDoneBinding
+import com.joaog.kanban.ui.adapter.TaskAdapter
 
 class DoneFragment : Fragment() {
 

@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.phietro.kanban"
+    namespace = "com.joaog.kanban"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.phietro.kanban"
+        applicationId = "com.joaog.kanban"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

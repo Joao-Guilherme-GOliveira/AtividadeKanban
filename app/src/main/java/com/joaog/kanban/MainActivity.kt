@@ -1,4 +1,4 @@
-package com.phietro.kanban
+package com.joaog.kanban
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity

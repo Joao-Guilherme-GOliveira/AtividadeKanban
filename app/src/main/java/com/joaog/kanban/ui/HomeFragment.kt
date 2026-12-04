@@ -1,12 +1,12 @@
-package com.phietro.kanban.ui
+package com.joaog.kanban.ui
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import com.phietro.kanban.R
-import com.phietro.kanban.databinding.FragmentHomeBinding
-import com.phietro.kanban.ui.adapter.ViewPagerAdapter
+import com.joaog.kanban.R
+import com.joaog.kanban.databinding.FragmentHomeBinding
+import com.joaog.kanban.ui.adapter.ViewPagerAdapter
 import com.google.android.material.tabs.TabLayoutMediator
 
 

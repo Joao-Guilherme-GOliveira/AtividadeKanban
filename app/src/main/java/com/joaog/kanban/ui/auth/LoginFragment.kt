@@ -1,13 +1,13 @@
-package com.phietro.kanban.ui.auth
+package com.joaog.kanban.ui.auth
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.navigation.fragment.findNavController
-import com.phietro.kanban.R
-import com.phietro.kanban.databinding.FragmentLoginBinding
-import com.phietro.kanban.util.showBottomSheet
+import com.joaog.kanban.R
+import com.joaog.kanban.databinding.FragmentLoginBinding
+import com.joaog.kanban.util.showBottomSheet
 
 class LoginFragment : Fragment() {
 

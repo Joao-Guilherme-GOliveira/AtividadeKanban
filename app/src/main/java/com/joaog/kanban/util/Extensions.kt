@@ -1,10 +1,10 @@
-package com.phietro.kanban.util
+package com.joaog.kanban.util
 
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.Toolbar
 import androidx.fragment.app.Fragment
-import com.phietro.kanban.R
-import com.phietro.kanban.databinding.BottomSheetBinding
+import com.joaog.kanban.R
+import com.joaog.kanban.databinding.BottomSheetBinding
 import com.google.android.material.bottomsheet.BottomSheetDialog
 
 

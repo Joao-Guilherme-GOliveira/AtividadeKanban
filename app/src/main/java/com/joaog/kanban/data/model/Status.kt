@@ -1,4 +1,4 @@
-package com.phietro.kanban.data.model
+package com.joaog.kanban.data.model
 
 enum class Status {
     TODO,

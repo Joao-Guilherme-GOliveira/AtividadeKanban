@@ -1,4 +1,4 @@
-package com.phietro.kanban.ui.adapter
+package com.joaog.kanban.ui.adapter
 
 import android.content.Context
 import android.view.LayoutInflater
@@ -6,10 +6,10 @@ import android.view.ViewGroup
 import androidx.core.content.ContextCompat
 import androidx.core.view.isVisible
 import androidx.recyclerview.widget.RecyclerView
-import com.phietro.kanban.R
-import com.phietro.kanban.data.model.Status
-import com.phietro.kanban.data.model.Task
-import com.phietro.kanban.databinding.ItemTaskBinding
+import com.joaog.kanban.R
+import com.joaog.kanban.data.model.Status
+import com.joaog.kanban.data.model.Task
+import com.joaog.kanban.databinding.ItemTaskBinding
 
 class TaskAdapter(
     private val context: Context,

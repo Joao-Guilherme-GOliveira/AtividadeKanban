@@ -1,4 +1,4 @@
-package com.phietro.kanban
+package com.joaog.kanban
 
 import org.junit.Test
 

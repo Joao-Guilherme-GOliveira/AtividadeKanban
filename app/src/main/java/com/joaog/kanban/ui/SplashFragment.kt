@@ -1,4 +1,4 @@
-package com.phietro.kanban.ui
+package com.joaog.kanban.ui
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -7,8 +7,8 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.navigation.fragment.findNavController
-import com.phietro.kanban.R
-import com.phietro.kanban.databinding.FragmentSplashBinding
+import com.joaog.kanban.R
+import com.joaog.kanban.databinding.FragmentSplashBinding
 
 
 
